@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec);
+    color: #5c4b51;
+    line-height: 1.8;
+    padding: 30px;
+}
+
+h1{
+    font-family: 'Playfair Display', serif;
+    color: #d63384;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 3rem;
+}
+
+h2{
+    font-family: 'Playfair Display', serif;
+    color: #c2185b;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+p{
+    margin-bottom: 15px;
+}
+
+fieldset{
+    border: none;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 850px;
+    box-shadow: 0 8px 20px rgba(214, 51, 132, 0.15);
+    transition: 0.3s;
+}
+
+fieldset:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(214, 51, 132, 0.25);
+}
+
+legend{
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #d63384;
+    padding: 8px 15px;
+}
+
+mark{
+    background: #ffd6e7;
+    color: #a61e5c;
+    padding: 3px 8px;
+    border-radius: 8px;
+}
+
+video{
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+a{
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #ff85a2, #d63384);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+a:hover{
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #d63384, #c2185b);
+}
+
+select{
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid #ffb6c1;
+    background: white;
+    color: #c2185b;
+    margin: 8px;
+}
+
+#leitura{
+    background: rgba(255,255,255,0.8);
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(214, 51, 132, 0.15);
+}
+
+em{
+    color: #6d4c5b;
+}
+
+@media(max-width:768px){
+    body{
+        padding: 15px;
+    }
+
+    h1{
+        font-size: 2.2rem;
+    }
+
+    fieldset{
+        padding: 18px;
+    }
+}
